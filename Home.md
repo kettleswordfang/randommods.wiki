@@ -11,3 +11,6 @@ the `portable cashcard reader` is also a rare find in `cop_evidence`, it's easie
 the `vintage power glove box` is found in `toy_store`, `elecsto_persele`, `livingroom` and `pawn`. you can find the advanced one in `cop_evidence` sometimes, but they're not too hard to make.
 
 also `software_math` now drops in `school` - and there's a really small chance of `default_zombie_death_drops` dropping the math or hack software. i dunno if that's too much.
+
+
+using the new `Guerilla Hacker` profession is the quickest way to see stuff.

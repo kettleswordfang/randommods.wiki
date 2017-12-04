@@ -14,3 +14,5 @@ also `software_math` now drops in `school` - and there's a really small chance o
 
 
 using the new `Guerilla Hacker` profession is the quickest way to see stuff.
+
+also now there's another `rc scouting car` you can make from the book.
